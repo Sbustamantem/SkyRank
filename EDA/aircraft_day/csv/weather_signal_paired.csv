@@ -1,0 +1,9 @@
+new,base,model,delta_ROC_AUC,lo,hi
+W_compact,B,logistic,-0.048,-0.121,0.043
+W_compact,B,gbm,0.003,-0.074,0.086
+BW,B,logistic,-0.056,-0.101,-0.013
+BW,B,gbm,-0.052,-0.1,-0.012
+W_full,B,logistic,-0.087,-0.166,0.023
+W_full,B,gbm,0.008,-0.08,0.086
+AW,A,logistic,-0.011,-0.03,0.007
+AW,A,gbm,0.001,-0.024,0.031

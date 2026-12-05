@@ -1,0 +1,13 @@
+new,base,model,delta_ROC_AUC,lo,hi
+W_wind_only,S_core,logistic,-0.0433,-0.0738,-0.0117
+W_wind_only,S_core,gbm,-0.0391,-0.0697,-0.004
+W_dep,S_core,logistic,-0.0363,-0.0667,-0.0087
+W_dep,S_core,gbm,-0.0455,-0.0764,-0.0133
+W_arr,S_core,logistic,-0.0193,-0.0482,0.0093
+W_arr,S_core,gbm,-0.0155,-0.0423,0.0147
+SW_dep,S_core,logistic,0.0123,-0.0004,0.0249
+SW_dep,S_core,gbm,0.0078,-0.0048,0.0206
+SW_arr,S_core,logistic,0.0186,0.0045,0.0338
+SW_arr,S_core,gbm,0.0174,0.0027,0.032
+SW_dep_legidx,S_full,logistic,0.0016,-0.0096,0.0124
+SW_dep_legidx,S_full,gbm,0.0034,-0.0051,0.0126

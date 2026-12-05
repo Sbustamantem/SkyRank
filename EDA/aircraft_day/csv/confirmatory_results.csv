@@ -1,0 +1,11 @@
+analysis,role,n_rows,positives,mean_pct_positives,effect,ci_lo,ci_hi,z,p_normal,p_mc,note
+P1 wind (all non-pilot years),PRIMARY,29070,570,0.544,0.044,0.0205,0.0675,3.6666,0.0001,0.0002,
+S0 gust spread (fl_max_gustiness),secondary (no claim),29070,570,0.5456,0.0456,0.0222,0.069,3.822,0.0001,0.0004,
+S1 exclude 2020-2021,sensitivity,27591,541,0.5434,0.0434,0.0193,0.0676,3.5245,0.0002,0.0004,
+S2 exclude 2022 onward,sensitivity,21828,428,0.5449,0.0449,0.0178,0.0721,3.2421,0.0006,0.0004,
+"S3 injury positives only (FATL, SERS, MINR)",sensitivity,22516,266,0.5561,0.0561,0.0216,0.0907,3.1846,0.0007,0.0012,
+S4 both first-leg airports observed,sensitivity,29022,569,0.5436,0.0436,0.02,0.0671,3.627,0.0001,0.0004,
+S5 strata also by observation-count tercile,sensitivity,20702,570,0.5347,0.0347,0.0112,0.0582,2.8928,0.0019,0.002,
+S6 wind relative to the airport's usual wind,sensitivity,28011,551,0.5463,0.0463,0.0223,0.0702,3.7839,0.0001,0.0004,removes the 'windy airport' effect
+S7 (post-hoc) strata also by season,post-hoc,17422,570,0.54,0.04,0.0166,0.0635,3.3425,0.0004,0.0004,compares days within the same season
+S8 (post-hoc) wind relative to the airport's usual wind in that season,post-hoc,25166,502,0.5415,0.0415,0.0164,0.0666,3.2386,0.0006,0.0008,removes airport and seasonal wind differences

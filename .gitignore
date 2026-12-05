@@ -1,0 +1,8 @@
+# Raw multi-GB datasets live on D:\Dataset_Origin (linked via directory junctions)
+safe_flights/
+crash_incident/
+download/
+PROJECT_STATE.md
+*.zip.part
+__pycache__/
+*.pyc
